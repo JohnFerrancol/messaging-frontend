@@ -115,9 +115,9 @@ npm run dev
 
 ## Roadmap
 
-- [ ] Creating the Register User Page
-  - [ ] Implement the UI to display the form to allow users who are not authenticated to the application yet to register
-  - [ ] Run the HTTP Request POST /api/v1/auth/register to register and authenticate the user
-- [ ] Creating the Log In User Page
-  - [ ] Implement the UI to display the form the allow users who are not authenticated to the application yet to log in
-  - [ ] Run the HTTP Request POST /api/v1/auth/login to register and login the user
+- [x] Creating the Register User Page
+  - [x] Implement the UI to display the form to allow users who are not authenticated to the application yet to register
+  - [x] Run the HTTP Request POST /api/v1/auth/register to register and authenticate the user
+- [x] Creating the Log In User Page
+  - [x] Implement the UI to display the form the allow users who are not authenticated to the application yet to log in
+  - [x] Run the HTTP Request POST /api/v1/auth/login to register and login the user
