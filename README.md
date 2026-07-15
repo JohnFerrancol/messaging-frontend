@@ -1,4 +1,4 @@
-# React Template
+# Messaging Frontend
 
 [Live Demo](#)<br/><br/>
 [Link to Backend](#)<br/><br/>
@@ -6,7 +6,7 @@
 
 ## Overview
 
-This is a project from [The Odin Project](https://theodinproject.com): [Project: ](#).
+This is a project from [The Odin Project](https://theodinproject.com): [Project: Messaging App](https://www.theodinproject.com/lessons/nodejs-messaging-app). This messaging app is inspired by [WhatsApp](https://web.whatsapp.com/). This allows users to create a user profile, send messages to each other, have a friends list and create group chats.
 
 ## Tech Stack
 
@@ -91,12 +91,12 @@ npm install npm@latest -g
 
 ### Installation
 
-Getting started on running the vite react server to your localhost, localhost:5173
+Getting started on running the Vite React server on your localhost, localhost:5173
 
 1. Cloning the repository
 
 ```sh
-git clone git@github.com:JohnFerrancol/XX.git
+git clone git@github.com:JohnFerrancol/messaging-frontend.git
 ```
 
 2. Installing npm packages
@@ -115,5 +115,9 @@ npm run dev
 
 ## Roadmap
 
-- [ ] XXX
-- [ ] XXX
+- [ ] Creating the Register User Page
+  - [ ] Implement the UI to display the form to allow users who are not authenticated to the application yet to register
+  - [ ] Run the HTTP Request POST /api/v1/auth/register to register and authenticate the user
+- [ ] Creating the Log In User Page
+  - [ ] Implement the UI to display the form the allow users who are not authenticated to the application yet to log in
+  - [ ] Run the HTTP Request POST /api/v1/auth/login to register and login the user
